@@ -1,0 +1,13 @@
+# Logs de execução (contêm dados de usuários)
+*.csv
+
+# PowerShell
+*.ps1xml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
